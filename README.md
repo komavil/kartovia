@@ -8,6 +8,10 @@
 **The map of your infrastructure**: what runs, where, plugged into what, and what changed.
 Version 0.0.1-alpha. *[Français](README.fr.md)*
 
+| Dashboard | Network diagram |
+|---|---|
+| ![Dashboard](docs/images/dashboard-en-dark.png) | ![Network diagram](docs/images/network-diagram-en-dark.png) |
+
 ## Install
 
 [Latest release](https://github.com/komavil/kartovia/releases)

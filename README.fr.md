@@ -8,6 +8,10 @@
 **La carte de l'infrastructure** : ce qui tourne, où, branché sur quoi, et ce qui a changé.
 Version 0.0.1-alpha. *[English](README.md)*
 
+| Tableau de bord | Schéma réseau |
+|---|---|
+| ![Tableau de bord](docs/images/dashboard-fr-dark.png) | ![Schéma réseau](docs/images/network-diagram-fr-dark.png) |
+
 ## Installation
 
 [Dernière version](https://github.com/komavil/kartovia/releases)
