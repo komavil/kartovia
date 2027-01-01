@@ -120,7 +120,10 @@ verifier_temoin(coffre, base)
 TYPES = charger()
 appli = Appli.depuis_env("kartovia", VERSION, base=DONNEES / "socle.sqlite")
 appli.confirmer_acces = True             # identité redemandée pour ouvrir un accès, changer ou lire une sauvegarde
+appli.corps_max = MAX_CORPS
 socle = Socle(appli, surveillance.TITRES)
+# fichier d'un script de collecte : la route compte elle-même (importation.LIMITE_FICHIER)
+socle.envois["/api/v1/imports/{cid}"] = None
 
 
 def reglages() -> dict:
