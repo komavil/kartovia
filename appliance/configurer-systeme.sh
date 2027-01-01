@@ -21,7 +21,7 @@ UNITES="$(kartovia-ctl unites /etc/systemd/system)"
 systemctl enable $UNITES nftables.service
 chown root:root /etc/systemd/system/kartovia*
 chmod 644 /etc/systemd/system/kartovia*.service /etc/systemd/system/kartovia*.path /etc/systemd/system/kartovia*.timer
-# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code d'enrôlement, secours) est écrit par
+# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code de premier accès, secours) est écrit par
 # kartovia-premier dans /etc/issue.d/kartovia.issue
 # sans numéro de version : /etc n'est pas remplacé par la voie « services », un fichier changé ici l'écarterait à chaque version
 printf '\nkartovia \\l\n' > /etc/issue
