@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **The map of your infrastructure**: what runs, where, plugged into what, and what changed.
 Version 0.0.1-alpha. *[Français](README.fr.md)*
 
